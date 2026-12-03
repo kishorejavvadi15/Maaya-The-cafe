@@ -1,9 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
-import exterior from "@/assets/cafe-exterior.jpg";
-import interior from "@/assets/interior.jpg";
-import barista from "@/assets/barista.jpg";
+import exterior from "@/assets/maayaa-exterior.jpg";
+import interior from "@/assets/maayaa-interior.jpg";
+import barista from "@/assets/maayaa-barista.jpg";
+import food1 from "@/assets/maayaa-food-1.jpg";
+import food2 from "@/assets/maayaa-food-2.jpg";
+import food3 from "@/assets/maayaa-food-3.jpg";
+import drinks from "@/assets/maayaa-drinks.jpg";
 import cappuccino from "@/assets/cappuccino.jpg";
 import shakes from "@/assets/shakes.jpg";
 import maggi from "@/assets/maggi.jpg";
@@ -25,9 +29,13 @@ export const Route = createFileRoute("/gallery")({
 });
 
 const PHOTOS = [
-  { src: exterior, alt: "Café exterior", span: "md:col-span-2 md:row-span-2" },
-  { src: interior, alt: "Café interior", span: "md:col-span-2" },
+  { src: exterior, alt: "Maayaa The Cafe exterior", span: "md:col-span-2 md:row-span-2" },
+  { src: interior, alt: "Inside Maayaa The Cafe", span: "md:col-span-2" },
   { src: barista, alt: "Coffee preparation", span: "md:row-span-2" },
+  { src: food1, alt: "Fresh from the kitchen", span: "" },
+  { src: food2, alt: "Maayaa special bites", span: "" },
+  { src: food3, alt: "Made to order", span: "" },
+  { src: drinks, alt: "Refreshments at Maayaa", span: "" },
   { src: cappuccino, alt: "Cappuccino with latte art", span: "" },
   { src: shakes, alt: "Thick shakes", span: "" },
   { src: maggi, alt: "Maayaa Special Maggi", span: "" },

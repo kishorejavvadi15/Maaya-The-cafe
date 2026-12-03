@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Navigation } from "lucide-react";
-import exterior from "@/assets/cafe-exterior.jpg";
+import exterior from "@/assets/maayaa-exterior.jpg";
 import { SITE } from "@/lib/site";
 
 /**

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import interior from "@/assets/interior.jpg";
-import barista from "@/assets/barista.jpg";
+import interior from "@/assets/maayaa-interior.jpg";
+import barista from "@/assets/maayaa-barista.jpg";
 import sandwich from "@/assets/sandwich-fries.jpg";
 import { PageHero } from "@/components/PageHero";
 

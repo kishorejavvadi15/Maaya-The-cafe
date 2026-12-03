@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Phone, MapPin, Clock, Instagram, Navigation } from "lucide-react";
-import exterior from "@/assets/cafe-exterior.jpg";
+import exterior from "@/assets/maayaa-exterior.jpg";
 import { SITE } from "@/lib/site";
 import { PageHero } from "@/components/PageHero";
 import { InstagramBand } from "@/components/InstagramBand";

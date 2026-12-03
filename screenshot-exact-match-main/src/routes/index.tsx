@@ -1,8 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import exterior from "@/assets/cafe-exterior.jpg";
+import exterior from "@/assets/maayaa-exterior.jpg";
 import logo from "@/assets/logo-gold.png";
-import interior from "@/assets/interior.jpg";
-import barista from "@/assets/barista.jpg";
+import interior from "@/assets/maayaa-interior.jpg";
+import barista from "@/assets/maayaa-barista.jpg";
 import cappuccino from "@/assets/cappuccino.jpg";
 import shakes from "@/assets/shakes.jpg";
 import pasta from "@/assets/pasta.jpg";
@@ -41,7 +41,7 @@ function Home() {
   return (
     <>
       <section className="relative isolate min-h-[88vh] overflow-hidden">
-        <img src={exterior} alt="Maayaa The Cafe exterior at dusk" className="absolute inset-0 -z-10 h-full w-full object-cover" />
+        <img src={exterior} alt="Maayaa The Cafe exterior" className="absolute inset-0 -z-10 h-full w-full object-cover" />
         <div className="hero-scrim absolute inset-0 -z-10" />
         <div className="mx-auto flex min-h-[88vh] max-w-4xl flex-col items-center justify-center px-5 py-20 text-center text-cream">
           <img src={logo} alt="Maayaa The Cafe" width={140} height={140} className="h-32 w-32 object-contain" />
