@@ -9,7 +9,7 @@ export const Route = createFileRoute("/menu")({
   head: () => ({
     meta: [
       { title: "Our Menu — Maayaa The Cafe" },
-      { name: "description", content: "Full menu and prices: chai, barista coffee, thick shakes, Maggi, fries, pasta, mojitos, sandwiches and combo deals." },
+      { name: "description", content: "Full menu and prices: chai, barista coffee, ice scoops, waffles, deserts, tresleches, thick shakes, Maggi, fries, pasta, mojitos, sandwiches and combo deals." },
       { property: "og:title", content: "Our Menu — Maayaa The Cafe" },
       { property: "og:description", content: "Chai, coffee, shakes, pasta, sandwiches and combos with prices in ₹." },
     ],
@@ -56,6 +56,7 @@ function MenuPage() {
             {shown.map((c) => (
               <div key={c.id} id={c.id} className="scroll-mt-48 break-inside-avoid">
                 <h2 className="font-script text-4xl text-chocolate md:text-5xl">{c.title}</h2>
+                {c.note && <p className="mt-1 text-sm italic text-muted-foreground">{c.note}</p>}
                 <div className="gold-rule my-4" />
                 <ul className="space-y-3">
                   {c.items.map((i) => (
