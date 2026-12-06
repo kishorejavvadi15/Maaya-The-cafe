@@ -21,7 +21,7 @@ const m = (rows: [string, number][]): MenuItem[] => rows.map(([name, price]) => 
 
 export const MENU: MenuCategory[] = [
   { id: "tea-ritual", title: "The Tea Ritual", items: m([["Classic Irani Chai", 25], ["Ginger Chai", 30], ["Elaichi Chai", 35], ["Masala Chai", 35], ["Lemon Tea", 35], ["Green Tea", 45], ["Kesar Chai", 55], ["Maayaa Special Chai", 59]]) },
-  { id: "baristas-corner", title: "Baristas Corner", items: m([["Espresso", 79], ["Americano", 89], ["Cappuccino", 119], ["Café Latte", 129], ["Flat White", 139], ["Café Mocha", 149], ["Caramel Latte", 159], ["Classic Cold Coffee", 119], ["Hazelnut Cold Coffee", 159], ["Iced Spanish Latte", 169]]) },
+  { id: "baristas-corner", title: "Baristas Corner", items: m([["Americano", 89], ["Cappuccino", 119], ["Classic Cold Coffee", 119], ["Hazelnut Cold Coffee", 119], ["Caramel Latte", 159], ["Iced Spanish Latte", 169]]) },
   { id: "signature-specials", title: "Maayaa Signature Specials", items: m([["Magic Rose Latte", 169], ["Midnight Mocha", 179], ["Maayaa Loaded Fries", 189], ["Magic Pink Pasta", 209], ["Love at First Sip Shake", 219]]) },
   { id: "combo-deals", title: "Maayaa Combo Deals", items: m([["Chai + Veg Sandwich", 99], ["Cold Coffee + Fries", 189], ["Maggi + Mint Mojito", 159], ["Pasta + Mojito", 249], ["Two Classic Coffee + Fries", 289]]) },
   { id: "maggi-magic", title: "Maggi Magic", items: m([["Classic Masala Maggi", 69], ["Veggie Maggi", 89], ["Butter Maggi", 99], ["Cheese Maggi", 109], ["Peri Peri Maggi", 119], ["Maayaa Special Maggi", 139]]) },
